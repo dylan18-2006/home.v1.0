@@ -353,6 +353,74 @@ main {
 .btn-comencemos:hover {
     transform: translateY(-2px);
 }
+/* BANNER CARRUSEL */
+
+.music-banner{
+    margin: 50px auto;
+}
+
+#musicCarousel{
+    background: rgba(255,255,255,.08);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.banner-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 350px;
+    padding: 40px;
+}
+
+.banner-text{
+    width: 50%;
+}
+
+.banner-text h3{
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.banner-text p{
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #d7d7d7;
+}
+
+.banner-image{
+    width: 45%;
+}
+
+.banner-image img{
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.carousel-control-prev,
+.carousel-control-next{
+    width: 5%;
+}
+.custom-indicators{
+    position: relative;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.custom-indicators button{
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50%;
+    margin: 0 6px !important;
+}
+
+.custom-indicators .active{
+    transform: scale(1.3);
+}
 
 
 /* RESPONSIVE */
