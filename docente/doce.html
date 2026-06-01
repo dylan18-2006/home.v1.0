@@ -29,29 +29,40 @@
             </a>
         </li>
         <li class="dropdown">
-            <a href="#" class="nav-item settings-btn">
+            <a href="#" id="settings-toggle" class="nav-item settings-btn">
                 <svg width="20" height="20" viewBox="0 0 24 24"
                     fill="none" stroke="currentColor"
                     stroke-width="2">
                     <circle cx="12" cy="12" r="3"></circle>
                     <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82
-                    l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06
-                    a1.65 1.65 0 0 0-1.82-.33
-                    1.65 1.65 0 0 0-1 1.51V21
-                    a2 2 0 1 1-4 0v-.09
-                    a1.65 1.65 0 0 0-1-1.51
-                    1.65 1.65 0 0 0-1.82.33l-.06.06
-                    a2 2 0 1 1-2.83-2.83l.06-.06
-                    a1.65 1.65 0 0 0 .33-1.82
-                    1.65 1.65 0 0 0-1.51-1H3
-                    a2 2 0 1 1 0-4h.09
-                    a1.65 1.65 0 0 0 1.51-1
-                    1.65 1.65 0 0 0-.33-1.82"></path>
+                l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06
+                a1.65 1.65 0 0 0-1.82-.33
+                1.65 1.65 0 0 0-1 1.51V21
+                a2 2 0 1 1-4 0v-.09
+                a1.65 1.65 0 0 0-1-1.51
+                1.65 1.65 0 0 0-1.82.33l-.06.06
+                a2 2 0 1 1-2.83-2.83l.06-.06
+                a1.65 1.65 0 0 0 .33-1.82
+                1.65 1.65 0 0 0-1.51-1H3
+                a2 2 0 1 1 0-4h.09
+                a1.65 1.65 0 0 0 1.51-1
+                1.65 1.65 0 0 0-.33-1.82l-.06-.06
+                a2 2 0 1 1 2.83-2.83l.06.06
+                a1.65 1.65 0 0 0 1.82.33H9
+                a1.65 1.65 0 0 0 1-1.51V3
+                a2 2 0 1 1 4 0v.09
+                a1.65 1.65 0 0 0 1 1.51
+                1.65 1.65 0 0 0 1.82-.33l.06-.06
+                a2 2 0 1 1 2.83 2.83l-.06.06
+                a1.65 1.65 0 0 0-.33 1.82V9
+                a1.65 1.65 0 0 0 1.51 1H21
+                a2 2 0 1 1 0 4h-.09
+                a1.65 1.65 0 0 0-1.51 1z"></path>
                 </svg>
             </a>
             <ul id="settings-menu" class="submenu">
                 <li>
-                    <a href="/logout" class="nav-item">
+                    <a href="../index.html" class="nav-item">
                         Cerrar Sesión
                     </a>
                 </li>
@@ -94,25 +105,34 @@
 
     </div>
 <script>
-const settingsBtn = document.getElementById("settings-toggle");
-const settingsMenu = document.getElementById("settings-menu");
+document.addEventListener("DOMContentLoaded", () => {
 
-settingsBtn.addEventListener("click", function (e) {
-    e.preventDefault();
-    settingsMenu.classList.toggle("show");
-});
+    const settingsBtn = document.getElementById("settings-toggle");
+    const settingsMenu = document.getElementById("settings-menu");
 
-// Cerrar al hacer clic fuera
-document.addEventListener("click", function (e) {
-
-    if (
-        !settingsBtn.contains(e.target) &&
-        !settingsMenu.contains(e.target)
-    ) {
-        settingsMenu.classList.remove("show");
+    if (!settingsBtn || !settingsMenu) {
+        console.log("No se encontraron los elementos");
+        return;
     }
+
+    settingsBtn.addEventListener("click", (e) => {
+        e.preventDefault();
+        settingsMenu.classList.toggle("show");
+    });
+
+    document.addEventListener("click", (e) => {
+
+        if (
+            !settingsBtn.contains(e.target) &&
+            !settingsMenu.contains(e.target)
+        ) {
+            settingsMenu.classList.remove("show");
+        }
+
+    });
 
 });
 </script>
+
 </body>
 </html>

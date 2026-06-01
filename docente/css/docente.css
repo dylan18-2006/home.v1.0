@@ -127,6 +127,9 @@ body {
 
     z-index: 999;
 }
+.submenu.show{
+    display: block;
+}
 
 .submenu .nav-item {
     display: block;
