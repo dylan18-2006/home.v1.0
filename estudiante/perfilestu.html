@@ -6,44 +6,108 @@
     <link rel="stylesheet" href="./css/estu.css">
 </head>
 <body>
-
-<header>
-    <h1>Perfil del Estudiante</h1>
-</header>
-
-<main>
-
-    <div class="logout-container">
-    <a href="../../index.html" class="btn-logout">
-        <span class="icon">✕</span> Cerrar Sesión
-    </a>
-</div> 
-
-    <!-- Información del estudiante -->
-    <section id="info-estudiante">
-        <h2> Información</h2>
-        <p><strong>Nombre:</strong> Juan Pérez</p>
-        <p><strong>Instrumento:</strong> Guitarra</p>
-    </section>
-
-    <!-- Clase -->
-    <section id="clase">
-        <h2> Clase Asignada</h2>
-        <p>Actualmente estás inscrito en:</p>
-
-        <a href="../../Clases/HTML/Refuerzo-estu.html" class="boton-clase">
-            Ir a clase Refuerzo
+<!-- Navegación -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <div class="logo-icon"></div>
+            QBYT
+        </div>
+        
+        <!-- Lista de navegación -->
+      <ul class="nav-links">
+    <li>
+        <a href="#" class="nav-item">
+            Inicio
         </a>
-    </section>
+    </li>
+    <li>
+        <a href="#" class="nav-item">
+            Ejercicios
+        </a>
+    </li>
+    <li class="dropdown">
+        <a href="#" class="nav-item settings-btn">
+            <!-- Icono rueda -->
+            <svg width="22" height="22" viewBox="0 0 24 24"
+                fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82
+                l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06
+                a1.65 1.65 0 0 0-1.82-.33
+                1.65 1.65 0 0 0-1 1.51V21
+                a2 2 0 1 1-4 0v-.09
+                a1.65 1.65 0 0 0-1-1.51
+                1.65 1.65 0 0 0-1.82.33l-.06.06
+                a2 2 0 1 1-2.83-2.83l.06-.06
+                a1.65 1.65 0 0 0 .33-1.82
+                1.65 1.65 0 0 0-1.51-1H3
+                a2 2 0 1 1 0-4h.09
+                a1.65 1.65 0 0 0 1.51-1
+                1.65 1.65 0 0 0-.33-1.82l-.06-.06
+                a2 2 0 1 1 2.83-2.83l.06.06
+                a1.65 1.65 0 0 0 1.82.33H9
+                a1.65 1.65 0 0 0 1-1.51V3
+                a2 2 0 1 1 4 0v.09
+                a1.65 1.65 0 0 0 1 1.51
+                1.65 1.65 0 0 0 1.82-.33l.06-.06
+                a2 2 0 1 1 2.83 2.83l-.06.06
+                a1.65 1.65 0 0 0-.33 1.82V9
+                a1.65 1.65 0 0 0 1.51 1H21
+                a2 2 0 1 1 0 4h-.09
+                a1.65 1.65 0 0 0-1.51 1z">
+                </path>
+            </svg>
+        </a>
+        <ul class="submenu">
+            <li>
+                <a href="../index.html" class="nav-item">
+                    Cerrar sesión
+                </a>
+            </li>
+        </ul>
+    </li>
+</ul>
+</nav>
 
+    <!-- Contenido Principal -->
+    <main class="container">
+        <h1>Perfil del Estudiante</h1>
 
-    <!-- Evaluaciones -->
+        <!-- Tarjeta de Información Personal -->
+        <div class="card">
+            <h2>Información</h2>
+            <div class="info-grid">
+                <span class="info-label">Nombre:</span>
+                <span class="info-value">Juan Pérez</span>
+                <span class="info-label">Curso:</span>
+                <span class="info-value">1001</span>
+            </div>
+        </div>
 
-</main>
+        <!-- Tarjeta de Clases -->
+        <div class="card">
+            <h2>Clase Asignada</h2>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem; font-size: 0.95rem;">Actualmente estás inscrito en:</p>
+            <p style="font-size: 1.15rem; margin-top: 0; margin-bottom: 1.5rem;">Clase 1001</p>
+            
+            <!-- Uso de <a> para la acción principal -->
+            <a href="/clase/refuerzo" class="btn-primary">Ir a clase </a>
+        </div>
+        <div class="card">
+            <h2>Clase Asignada</h2>
+            <p style="color: var(--text-muted); margin-bottom: 0.5rem; font-size: 0.95rem;">Actualmente estás inscrito en:</p>
+            <p style="font-size: 1.15rem; margin-top: 0; margin-bottom: 1.5rem;">Módulo de Entrenamiento Auditivo</p>
+            
+            <!-- Uso de <a> para la acción principal -->
+            <a href="/clase/refuerzo" class="btn-primary">Ir a clase</a>
+        </div>
+    </main>
 
-<footer>
-    <p>Plataforma de aprendizaje musical</p>
-</footer>
-
+    <!-- Pie de página -->
+    <footer class="footer">
+        Plataforma de aprendizaje musical
+    </footer>
 </body>
 </html>
